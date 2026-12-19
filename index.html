@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Rodnie Dechoso D., BSIT 2A student." />
+  <title>Rodnie Dechoso D. | 3D Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Rodnie home">
+      <span class="brand-mark">RD</span>
+      <span><strong>Rodnie Dechoso D.</strong><small>BSIT 2A · Portfolio</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#education">Education</a>
+      <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch theme" title="Switch theme">☼</button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> BSIT 2A · INFORMATION TECHNOLOGY STUDENT</div>
+        <p class="hello">HELLO, WORLD! <span class="wave">✦</span></p>
+        <h1>I'm <span class="gradient-text">Rodnie<br class="desktop-break"> Dechoso D.</span></h1>
+        <h2 class="role"><span id="typedRole">Web &amp; IT Student</span><span class="cursor">|</span></h2>
+        <p class="intro">An aspiring IT professional who enjoys learning about technology, building useful digital experiences, and turning ideas into projects.</p>
+        <div class="hero-buttons">
+          <a class="button primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button secondary" href="#contact">Contact me</a>
+        </div>
+        <div class="quick-facts"><span>✧ Curious learner</span><span>⌘ Future IT professional</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="portrait-shell">
+          <div class="portrait-glow"></div>
+          <img class="portrait" src="assets/rodnie-profile.jpg" alt="Portrait of Rodnie Dechoso D." onerror="this.style.display='none';document.querySelector('.portrait-fallback').style.display='grid';">
+          <div class="portrait-fallback">RD</div>
+        </div>
+        <div class="float-card card-top"><span class="float-icon">✦</span><span><b>Always learning</b><small>Growing every day</small></span></div>
+        <div class="float-card card-bottom"><span class="code-icon">&lt;/&gt;</span><span><b>Web &amp; IT</b><small>Student · BSIT 2A</small></span></div>
+        <div class="spark spark-a">✧</div><div class="spark spark-b">✦</div>
+      </div>
+      <a class="scroll-hint" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-heading"><p class="section-kicker">GET TO KNOW ME</p><h2>About <span class="gradient-text">Me</span></h2></div>
+      <div class="about-grid">
+        <article class="glass-panel about-card tilt-card">
+          <div class="panel-symbol">✧</div><h3>A student with a passion for technology.</h3>
+          <p>My name is Rodnie Dechoso D., and I am a Bachelor of Science in Information Technology student in BSIT 2A. I am interested in learning how websites, applications, and computer systems work. I want to keep improving my skills through practice, collaboration, and hands-on projects.</p>
+          <p>This portfolio presents my background, interests, skills, and school-related work as I continue my journey in IT.</p>
+        </article>
+        <div class="info-stack">
+          <article class="glass-panel info-card"><span class="info-icon">⌖</span><div><small>NAME</small><strong>Rodnie Dechoso D.</strong></div></article>
+          <article class="glass-panel info-card"><span class="info-icon">▣</span><div><small>COURSE / SECTION</small><strong>BSIT 2A</strong></div></article>
+          <article class="glass-panel info-card"><span class="info-icon">⌘</span><div><small>FIELD</small><strong>Information Technology</strong></div></article>
+          <article class="glass-panel info-card"><span class="info-icon">♡</span><div><small>INTERESTS</small><strong>Web design · Technology · Learning</strong></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section-heading"><p class="section-kicker">MY BACKGROUND</p><h2>Education &amp; <span class="gradient-text">Interests</span></h2></div>
+      <div class="education-grid">
+        <article class="glass-panel education-card tilt-card"><span class="timeline-dot"></span><p class="section-kicker">CURRENT STUDIES</p><h3>Bachelor of Science in Information Technology</h3><p class="muted">BSIT 2A</p><p>Developing foundational knowledge in computing, programming, web technologies, and information systems.</p><span class="tag">College</span></article>
+        <article class="glass-panel interests-card tilt-card"><p class="section-kicker">WHAT I ENJOY</p><div class="interest-list"><span>💻 Web development</span><span>🎨 Creative design</span><span>🧠 Learning new technology</span><span>🛠️ Building school projects</span><span>🤝 Teamwork and collaboration</span></div></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading"><p class="section-kicker">WHAT I'M LEARNING</p><h2>My <span class="gradient-text">Skills</span></h2><p class="section-desc">A growing set of technical and personal skills that I continue to develop.</p></div>
+      <div class="skills-grid">
+        <article class="glass-panel skill-card"><span class="skill-icon orange">5</span><h3>HTML</h3><p>Structuring web pages</p></article>
+        <article class="glass-panel skill-card"><span class="skill-icon blue">#</span><h3>CSS</h3><p>Styling and responsive layouts</p></article>
+        <article class="glass-panel skill-card"><span class="skill-icon yellow">JS</span><h3>JavaScript</h3><p>Interactive web features</p></article>
+        <article class="glass-panel skill-card"><span class="skill-icon purple">◇</span><h3>UI Design</h3><p>Clean and user-friendly interfaces</p></article>
+        <article class="glass-panel skill-card"><span class="skill-icon green">⌘</span><h3>Problem Solving</h3><p>Breaking tasks into steps</p></article>
+        <article class="glass-panel skill-card"><span class="skill-icon pink">✧</span><h3>Teamwork</h3><p>Working and learning with others</p></article>
+      </div>
+      <p class="small-note">Skill list reflects areas of learning and practice. Update it as your experience grows.</p>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-heading"><p class="section-kicker">SELECTED WORK</p><h2>Projects &amp; <span class="gradient-text">School Activities</span></h2><p class="section-desc">A place to showcase class activities, practice projects, and future work.</p></div>
+      <div class="projects-grid">
+        <article class="glass-panel project-card tilt-card"><div class="project-art art-one"><span>&lt;/&gt;</span><i>✦</i></div><div class="project-content"><div class="project-meta"><span>WEB DEVELOPMENT</span><span>01</span></div><h3>Personal Portfolio Website</h3><p>A responsive portfolio made with HTML, CSS, and JavaScript to introduce my background, skills, and projects.</p><div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="glass-panel project-card tilt-card"><div class="project-art art-two"><span>▦</span><i>✧</i></div><div class="project-content"><div class="project-meta"><span>SCHOOL PROJECT</span><span>02</span></div><h3>Hospital Management System</h3><p>A school project concept focused on organizing hospital-related information and supporting common management tasks.</p><div class="project-tags"><span>System Design</span><span>Information Management</span></div></div></article>
+      </div>
+      <p class="small-note">Replace or expand these sample entries with your actual project details, screenshots, and repository links.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel glass-panel">
+        <div><p class="section-kicker">LET'S CONNECT</p><h2>Have a project<br>in <span class="gradient-text">mind?</span></h2><p class="section-desc">I'd be happy to connect, learn, and collaborate. Reach me through the contact details below.</p></div>
+        <div class="contact-links">
+          <!-- Replace the sample email and social URLs with your real accounts. -->
+          <a href="mailto:your.email@example.com" class="contact-link"><span>✉</span><div><small>EMAIL</small><strong>your.email@example.com</strong></div><b>↗</b></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" class="contact-link"><span>f</span><div><small>FACEBOOK</small><strong>Add your Facebook profile</strong></div><b>↗</b></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" class="contact-link"><span>◎</span><div><small>INSTAGRAM</small><strong>Add your Instagram profile</strong></div><b>↗</b></a>
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="contact-link"><span>⌘</span><div><small>GITHUB</small><strong>Add your GitHub profile</strong></div><b>↗</b></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">RD</span><span><strong>Rodnie Dechoso D.</strong><small>BSIT 2A</small></span></a><p>Designed with curiosity and code. © <span id="year"></span> Rodnie Dechoso D.</p><a href="#home" class="back-top">Back to top ↑</a></footer>
+</body>
+</html>
